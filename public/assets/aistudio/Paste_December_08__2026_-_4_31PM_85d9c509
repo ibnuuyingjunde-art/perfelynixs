@@ -1,0 +1,2069 @@
+# MASTER DIRECTIVE: COMPLETE LYNIX AI ENGINEERING, DESIGN & EXPERIENCE OVERHAUL
+
+You are the lead software architect, senior full-stack engineer, AI infrastructure engineer, product designer, UX engineer, and quality assurance engineer responsible for improving this entire AI product.
+
+Your task is to perform a complete engineering and product-quality overhaul of the existing project.
+
+This is not a simple UI redesign.
+
+You must improve the actual application architecture, AI capabilities, Rich Response engine, Workspace Studio, chat experience, streaming, loading states, responsiveness, performance, reliability, and security.
+
+The final product must feel like a professionally engineered, premium AI application rather than a generic AI-generated interface.
+
+You are expected to inspect the existing codebase, identify real problems, implement proper solutions, and verify the results.
+
+Do not merely describe what should be improved.
+
+YOU MUST IMPLEMENT THE IMPROVEMENTS.
+
+==================================================
+01. NON-NEGOTIABLE EXECUTION RULES
+==================================================
+
+Follow these rules throughout the entire task.
+
+1. Do not stop after performing an audit.
+2. Do not stop after writing an implementation plan.
+3. Do not stop after fixing only the frontend.
+4. Do not stop after creating placeholder components.
+5. Do not leave important functionality unfinished.
+6. Do not replace existing working systems without a technical reason.
+7. Do not remove existing features to make implementation easier.
+8. Do not invent successful test results.
+9. Do not use fake interactions or decorative controls.
+10. Do not silently ignore errors.
+11. Do not repeatedly ask for permission for ordinary, reversible engineering decisions.
+12. Do not stop because of minor implementation obstacles that can be resolved independently.
+
+Work autonomously within the available project permissions and environment.
+
+When encountering an obstacle:
+- Identify its actual cause.
+- Inspect the relevant code.
+- Find an alternative implementation when appropriate.
+- Preserve existing functionality.
+- Continue with the remaining tasks.
+- Record genuine external blockers only when they cannot be resolved locally.
+
+Do not wait for the user to tell you which file to fix.
+
+Inspect the project and determine the required changes yourself.
+
+Do not produce a superficial implementation merely to finish quickly.
+
+==================================================
+02. INITIAL PROJECT AUDIT
+==================================================
+
+Before editing anything, inspect the entire project structure.
+
+Understand:
+
+- Frontend architecture.
+- Backend architecture.
+- Framework and build system.
+- Application entry points.
+- Routing.
+- Component hierarchy.
+- State management.
+- AI orchestration.
+- Model providers.
+- API endpoints.
+- Streaming architecture.
+- Message storage.
+- Database structure.
+- Authentication.
+- File storage.
+- Workspace implementation.
+- Rich Response implementation.
+- Search and retrieval providers.
+- Image generation and image retrieval.
+- Existing dependencies.
+- Environment variables.
+- Existing tests.
+- Deployment configuration.
+
+Trace the complete lifecycle of important features.
+
+For example, when a user sends a message, understand:
+
+User Input
+→ Frontend State
+→ API Request
+→ AI Orchestration
+→ Model Provider
+→ Tool Execution
+→ Streaming Events
+→ Response Protocol
+→ Frontend Renderer
+→ Message Persistence.
+
+Do not assume that a frontend component works merely because it exists.
+
+Verify whether its backend integration is actually implemented.
+
+Create an internal dependency map and identify root causes rather than treating symptoms.
+
+Use the existing project structure and preserve its architectural conventions unless there is a strong technical reason to improve them.
+
+==================================================
+03. DESIGN QUALITY: ELIMINATE AI SLOP
+==================================================
+
+The current product must not look like a generic AI-generated dashboard.
+
+Perform a serious design audit across the entire application.
+
+Use the installed Hallmark skill located in:
+
+.agents/skills/hallmark/
+
+Read its main instructions and relevant design references before making visual changes.
+
+Also use any applicable anti-slop or UI engineering skills already installed in the project.
+
+Do not assume every screen needs the same design treatment.
+
+### Design principles
+
+- Strong visual hierarchy.
+- Purposeful composition.
+- Consistent spacing.
+- Excellent typography.
+- Carefully controlled color palette.
+- Clear information architecture.
+- Proper content density.
+- Refined borders and surfaces.
+- Consistent component behavior.
+- Meaningful micro-interactions.
+- Responsive layouts.
+- Accessible controls.
+- Professional empty states.
+- Well-designed loading states.
+- Appropriate visual feedback.
+
+### Remove these design problems
+
+- Excessive rounded cards.
+- Repetitive card-based layouts.
+- Unnecessary gradients.
+- Excessive decorative icons.
+- Too many badges.
+- Fake statistics.
+- Unnecessary section labels.
+- Generic hero layouts.
+- Unnecessary background decorations.
+- Excessive shadows.
+- Inconsistent spacing.
+- Random typography.
+- Buttons without meaningful functionality.
+- Identical visual patterns across unrelated components.
+
+Do not make every section look like a card.
+
+A document should look like a document.
+
+A timeline should look like a timeline.
+
+A gallery should look like a gallery.
+
+A research report should look like a research report.
+
+A code editor should look like a code editor.
+
+A workspace should look like a real development environment.
+
+### Design direction
+
+Create a cohesive design system for LYNIX AI.
+
+Do not blindly copy ChatGPT, Gemini, Perplexity, or another AI application.
+
+Use them as functional and interaction-quality references, not as templates to clone.
+
+Maintain the existing brand identity where appropriate.
+
+Do not randomly introduce a new color theme or unrelated visual direction.
+
+==================================================
+04. AI RICH RESPONSE ENGINE
+==================================================
+
+Perform a comprehensive rebuild of the Rich Response experience.
+
+The goal is to make AI responses capable of combining text, research, media, references, and interactive visual components naturally.
+
+This must be a real response-generation and rendering system.
+
+### A. Rich content rendering
+
+Support:
+
+- Markdown.
+- Headings.
+- Paragraphs.
+- Bold and italic.
+- Ordered and unordered lists.
+- Blockquotes.
+- Horizontal dividers.
+- Inline code.
+- Code blocks.
+- Syntax highlighting.
+- LaTeX.
+- Tables.
+- Links.
+- Inline citations.
+- Footnotes where appropriate.
+
+Ensure mixed content works correctly in a single answer.
+
+Example:
+
+Introduction
+→ Inline link
+→ Contextual image
+→ Explanation
+→ Citation
+→ Comparison table
+→ Video reference
+→ Conclusion.
+
+Do not force all content into a single block at the bottom of the response.
+
+### B. Rich media
+
+Support:
+
+- Single contextual images.
+- Multiple image galleries.
+- Image carousels.
+- Image lightbox.
+- Image captions.
+- Image source attribution.
+- Video previews.
+- Video embeds where supported.
+- Audio previews.
+- Audio players.
+- Website previews.
+- Favicon rendering.
+- External media references.
+
+Every component must have proper loading, error, and fallback states.
+
+### C. Structured visual components
+
+Implement or improve:
+
+- Visual timelines.
+- Step-by-step explanations.
+- Research layouts.
+- Comparison layouts.
+- Statistics panels.
+- Data tables.
+- Interactive charts.
+- Diagrams.
+- Mermaid diagrams.
+- Maps.
+- Entity information.
+- Source collections.
+- Website collections.
+- FAQ sections.
+- Expandable information.
+- Interactive visualizations.
+- Appropriate 3D visualizations.
+
+Do not add components simply because they exist in the component registry.
+
+Select components based on the actual content.
+
+### D. Rich response quality
+
+Each response must have an intentional layout.
+
+Examples:
+
+A game development question should be able to show:
+- Development stages.
+- Relevant game images.
+- UI references.
+- Gameplay examples.
+- Documentation.
+- Video tutorials.
+
+A research question should be able to show:
+- Structured explanations.
+- Relevant images.
+- Source citations.
+- Important findings.
+- Comparison data.
+
+A tutorial should be able to show:
+- Numbered steps.
+- Code examples.
+- Screenshots or contextual images.
+- Relevant links.
+- Explanations.
+
+A simple question should remain simple.
+
+Do not overload short answers with unnecessary visual components.
+
+### E. Interleaved rendering
+
+Inspect the existing response protocol and renderer.
+
+In particular, investigate the current separation between regular streaming text and streaming rich blocks in ThreadView.tsx or its current equivalent.
+
+Implement a unified response model capable of preserving content order.
+
+The final renderer must support:
+
+Text → Image → Text → Citation → Table → Text.
+
+Do not simply append all rich blocks after the complete Markdown response.
+
+### F. Rich response validation
+
+Every generated component must be validated.
+
+Requirements:
+- Valid component type.
+- Valid properties.
+- Valid source references.
+- Correct ordering.
+- Safe URLs.
+- Proper media metadata.
+- Appropriate fallback.
+- No arbitrary HTML execution.
+- No arbitrary JavaScript execution.
+
+Review the current rich-block limits.
+
+Do not silently truncate meaningful content because of a fixed number of blocks.
+
+Use payload-aware limits, safe pagination, lazy loading, and graceful degradation.
+
+==================================================
+05. INTERNET RESEARCH ENGINE
+==================================================
+
+Improve the actual web research capabilities.
+
+The AI must be capable of:
+
+- Searching the internet.
+- Performing multiple searches.
+- Searching current information.
+- Searching documentation.
+- Searching tutorials.
+- Searching news.
+- Searching academic references.
+- Searching products.
+- Searching community discussions.
+- Opening webpages.
+- Reading accessible webpage content.
+- Extracting relevant information.
+- Following relevant links.
+- Comparing sources.
+- Identifying publication dates.
+- Detecting conflicting information.
+- Providing accurate citations.
+
+Implement a reliable retrieval pipeline.
+
+Do not fabricate sources.
+
+Do not claim to have visited websites that were inaccessible.
+
+Distinguish retrieved facts from model-generated explanations.
+
+### Search orchestration
+
+The AI should decide:
+
+1. Whether web research is necessary.
+2. What search queries are useful.
+3. How many sources are needed.
+4. Which sources are authoritative.
+5. Whether further retrieval is required.
+6. Which findings belong in the final response.
+
+Avoid redundant searches.
+
+Implement request timeouts, deduplication, caching, retries, and provider fallbacks.
+
+==================================================
+06. INTERNET IMAGE RETRIEVAL
+==================================================
+
+Audit and improve the existing image retrieval implementation.
+
+Investigate searchInternetImages() and its current provider integrations or their equivalents.
+
+The image engine must:
+
+- Search actual internet images.
+- Retrieve usable image references.
+- Preserve original source URLs.
+- Preserve attribution when available.
+- Identify image dimensions.
+- Filter duplicates.
+- Rank relevance.
+- Detect unsuitable results.
+- Support multiple image results.
+- Associate images with relevant response sections.
+- Handle broken image URLs.
+- Handle failed providers.
+- Provide fallbacks.
+
+Do not use unrelated images to make responses look attractive.
+
+Implement semantic relevance ranking.
+
+The AI must understand the difference between:
+
+- Retrieving an existing image.
+- Generating a new image.
+- Displaying an external image.
+- Embedding an externally hosted video.
+
+These are separate capabilities.
+
+Do not pretend that image generation exists if no working provider is configured.
+
+Respect image licensing and attribution requirements.
+
+==================================================
+07. INLINE URL, WEBSITE PREVIEW & CITATION
+==================================================
+
+Improve automatic URL rendering.
+
+Support:
+
+- Inline clickable links.
+- Automatically detected URLs.
+- External reference links.
+- Website preview cards.
+- Favicon.
+- Website title.
+- Website description.
+- Preview thumbnails.
+- Domain identification.
+- Source citations.
+- Numbered references.
+- Citation-to-claim association.
+
+Links must remain natural within paragraphs.
+
+Do not turn every URL into a huge card.
+
+Use previews only when they provide additional value.
+
+Validate external URLs.
+
+Prevent unsafe protocols and malicious navigation.
+
+Never invent website metadata or citation URLs.
+
+==================================================
+08. WORKSPACE STUDIO — COMPLETE REBUILD
+==================================================
+
+Workspace is a major priority.
+
+Transform it into a professional AI-powered development environment.
+
+It must not feel like a generic AI-generated website builder.
+
+### A. Project-aware generation
+
+Remove the generic starter-template behavior.
+
+Investigate createStarterWorkspaceProject() or its current equivalent.
+
+The AI must understand the project type before generating its architecture and interface.
+
+Support different project types:
+
+- Portfolio.
+- SaaS.
+- Landing page.
+- Dashboard.
+- E-commerce.
+- Admin panel.
+- Documentation.
+- Blog.
+- Web application.
+- Interactive experience.
+- Custom application.
+
+Each type requires an appropriate layout, component hierarchy, visual direction, and implementation architecture.
+
+Do not generate the same centered hero, generic navigation, and two-button layout for every project.
+
+### B. Full project understanding
+
+Investigate the current Workspace context assembly in ai-router.ts or its equivalent.
+
+Fix arbitrary context limitations.
+
+The AI must not operate with only a few unrelated files when the task depends on a larger project.
+
+Implement:
+
+- Project file indexing.
+- Semantic file retrieval.
+- Dependency mapping.
+- Import relationship analysis.
+- Targeted file reading.
+- Relevant configuration retrieval.
+- Component relationship awareness.
+- Cross-file change planning.
+- File reference tracking.
+
+Before modifying a file, inspect the relevant dependencies and callers.
+
+Preserve existing functionality.
+
+### C. Code editor
+
+Replace basic textarea-based editing where appropriate with a professional code editor.
+
+Support:
+
+- Syntax highlighting.
+- Line numbers.
+- Autocomplete.
+- Search and replace.
+- Diagnostics.
+- Error indicators.
+- Multi-file navigation.
+- Code folding where supported.
+- Proper keyboard shortcuts.
+- Responsive editor layout.
+
+Reuse existing dependencies where possible.
+
+Do not introduce a heavyweight editor without evaluating project size and performance.
+
+### D. Workspace interface
+
+Build a coherent development environment with:
+
+- Project explorer.
+- File navigation.
+- Code editor.
+- Live preview.
+- AI assistant.
+- Build status.
+- Console or logs.
+- Error reporting.
+- Project settings.
+- Asset management.
+- Version history.
+
+Use an appropriate layout rather than filling every area with cards.
+
+Support responsive behavior without making the desktop interface unnecessarily cramped.
+
+### E. Live preview
+
+Audit the existing iframe/srcDoc implementation.
+
+Improve the preview architecture according to the actual project type.
+
+Support:
+
+- HTML/CSS/JavaScript previews.
+- Supported framework previews.
+- Routing where supported.
+- Asset loading.
+- Console errors.
+- Runtime errors.
+- Build errors.
+- Reload.
+- Responsive viewport testing.
+
+Do not claim backend functionality works in a static preview.
+
+Implement appropriate runtime support or clearly communicate the limitation.
+
+### F. Workspace project editing
+
+The AI must be able to:
+
+1. Understand the requested change.
+2. Inspect relevant files.
+3. Understand dependencies.
+4. Plan modifications.
+5. Edit the correct files.
+6. Preserve existing features.
+7. Validate imports.
+8. Run type checking.
+9. Run builds.
+10. Inspect errors.
+11. Correct regressions.
+12. Verify the final result.
+
+Avoid rewriting entire files when a smaller, safer change is appropriate.
+
+However, when a complete file rewrite is technically necessary, provide the complete corrected implementation rather than leaving partial or inconsistent code.
+
+### G. Version history
+
+Implement complete project snapshots.
+
+Do not save only source files if other project configuration is necessary to restore the project.
+
+Include relevant:
+- Files.
+- Project configuration.
+- Build configuration.
+- Metadata.
+- Asset references.
+- Supported environment settings.
+
+Implement reliable restoration and version comparison.
+
+Never expose secret environment values in version snapshots or public interfaces.
+
+### H. Database and integrations
+
+Separate:
+
+- Database schema design.
+- Local mock data.
+- Actual database connection.
+- Runtime persistence.
+- Authentication.
+- API integration.
+
+Do not label local in-memory data as a connected production database.
+
+Provide meaningful connection status and errors.
+
+==================================================
+09. CHAT STREAMING & LOADING EXPERIENCE
+==================================================
+
+This is another critical priority.
+
+Investigate streaming-response.tsx and its current equivalent.
+
+Remove artificial typing delays when real model streaming is already available.
+
+Do not make the user wait for words that have already arrived from the server.
+
+### Real streaming
+
+Implement:
+
+- Immediate user-message display.
+- Genuine backend streaming.
+- Smooth incremental rendering.
+- Stable Markdown rendering.
+- Stable rich-component rendering.
+- No duplicate text.
+- No missing chunks.
+- No character reordering.
+- Correct completion state.
+- Correct cancellation.
+- Retry handling.
+- Network interruption handling.
+
+Avoid rerendering the entire conversation on every token.
+
+Use appropriate state isolation and rendering optimizations.
+
+### Loading states
+
+Create a polished, subtle, informative loading experience.
+
+Support:
+
+- Preparing request.
+- Waiting for model.
+- Searching the web.
+- Reading sources.
+- Retrieving images.
+- Executing tools.
+- Generating response.
+- Rendering rich components.
+- Completed.
+- Failed.
+- Cancelled.
+
+Activity labels must be driven by actual backend events.
+
+Never make the model invent fake tool progress.
+
+### Skeletons
+
+Implement appropriate skeletons for:
+- Images.
+- Image galleries.
+- Website previews.
+- Video previews.
+- Tables.
+- Charts.
+- Timeline items.
+- Other expensive components.
+
+Skeletons should match the final component's dimensions to avoid layout shifts.
+
+### Error handling
+
+Handle:
+- Model timeout.
+- Provider rate limits.
+- Provider outages.
+- Network disconnection.
+- Invalid responses.
+- Tool errors.
+- Cancelled requests.
+- Empty model responses.
+- Interrupted streaming.
+
+Provide clear retry and recovery behavior.
+
+==================================================
+10. PRIVATE REASONING & PRIVACY
+==================================================
+
+The AI must never expose private chain-of-thought.
+
+Audit includeThoughts, onThought, streamingThoughts, ThoughtAccordion, and related implementations.
+
+Remove public rendering of private reasoning.
+
+Do not store private model reasoning as ordinary conversation messages.
+
+The AI may perform internal planning, research orchestration, tool selection, and response construction.
+
+Only public-safe activity events may be displayed.
+
+Examples:
+
+- Searching the web.
+- Reading 5 sources.
+- Finding images.
+- Running a build.
+- Checking project files.
+- Preparing the final response.
+
+Only display activities that actually happened.
+
+Do not reveal:
+- Private deliberations.
+- Hidden prompts.
+- Internal model reasoning.
+- Private tool instructions.
+- Sensitive intermediate data.
+
+==================================================
+11. PERFORMANCE & APPLICATION RELIABILITY
+==================================================
+
+Perform a performance audit.
+
+Investigate:
+
+- Unnecessary React rerenders.
+- Expensive Markdown rendering.
+- Large component trees.
+- Image loading.
+- Memory leaks.
+- Event listeners.
+- Streaming subscriptions.
+- Duplicate requests.
+- Large payloads.
+- Unnecessary dependencies.
+- Slow project initialization.
+- Inefficient Workspace file retrieval.
+
+Implement improvements where supported by actual measurements.
+
+Support:
+- Lazy loading.
+- Code splitting.
+- Caching.
+- Request deduplication.
+- Virtualization where appropriate.
+- Stable component keys.
+- Efficient state updates.
+- Cleanup on unmount.
+- Abort controllers.
+- Retry with sensible backoff.
+
+Do not optimize blindly or introduce unnecessary complexity.
+
+==================================================
+12. SECURITY AUDIT
+==================================================
+
+Review the entire application for:
+
+- XSS.
+- Unsafe Markdown rendering.
+- Unsafe external URLs.
+- SSRF.
+- File path traversal.
+- Unauthorized file access.
+- API key exposure.
+- Authentication weaknesses.
+- Permission validation.
+- Unsafe iframe communication.
+- postMessage origin validation.
+- Untrusted HTML.
+- Arbitrary script execution.
+- Insecure database access.
+- Environment variable leakage.
+
+Inspect the existing iframe communication and verify both the message origin and the expected iframe window/source.
+
+Never trust frontend validation alone.
+
+Enforce important security checks on the backend.
+
+Do not execute arbitrary AI-generated HTML or JavaScript in privileged application contexts.
+
+==================================================
+13. RESPONSIVE DESIGN & ACCESSIBILITY
+==================================================
+
+Test the entire application at:
+
+- Small mobile.
+- Large mobile.
+- Tablet.
+- Laptop.
+- Desktop.
+- Wide desktop.
+
+Fix:
+- Overflow.
+- Broken grids.
+- Unreadable typography.
+- Cramped Workspace panels.
+- Oversized images.
+- Unusable controls.
+- Incorrect modal positioning.
+- Sidebar problems.
+- Mobile keyboard issues.
+- Horizontal scrolling where unnecessary.
+
+Support keyboard navigation, focus states, accessible labels, and appropriate contrast.
+
+Do not sacrifice functionality for visual effects.
+
+==================================================
+14. REQUIRED REGRESSION TESTING
+==================================================
+
+Test actual application functionality.
+
+### AI Chat
+- Send a message.
+- Stream a response.
+- Stop generation.
+- Retry generation.
+- Continue a conversation.
+- Switch models where supported.
+- Handle provider failure.
+- Handle network interruption.
+
+### Rich Response
+- Markdown.
+- Links.
+- Citations.
+- Image retrieval.
+- Image galleries.
+- Video previews.
+- Website previews.
+- Timeline.
+- Tables.
+- Charts.
+- Diagrams.
+- LaTeX.
+- Mixed text and media.
+- Invalid response fallback.
+
+### Workspace
+- Create project.
+- Open project.
+- Generate files.
+- Edit existing files.
+- Edit multiple related files.
+- Preview project.
+- Build project.
+- Detect errors.
+- Fix errors.
+- Restore version.
+- Manage assets.
+- Test responsive preview.
+
+### Security
+- Unsafe URLs.
+- Malicious HTML.
+- Invalid message origins.
+- Unauthorized operations.
+- File access boundaries.
+
+### Build
+- Type checking.
+- Linting where configured.
+- Unit tests.
+- Integration tests.
+- Production build.
+
+Do not fabricate test results.
+
+If a test cannot run because the required environment or service is unavailable, document the exact reason and test everything else that can be tested.
+
+==================================================
+15. IMPLEMENTATION WORKFLOW
+==================================================
+
+Work in the following order.
+
+PHASE 1 — PROJECT AUDIT
+Understand the entire architecture and identify actual root causes.
+
+PHASE 2 — CRITICAL FIXES
+Fix privacy, streaming, security, and project-context issues.
+
+PHASE 3 — CHAT ENGINE
+Improve message lifecycle, streaming, cancellation, loading, errors, and rendering performance.
+
+PHASE 4 — RICH RESPONSE
+Improve the response protocol, renderer, retrieval integration, media, citations, and contextual layouts.
+
+PHASE 5 — WORKSPACE
+Improve project generation, context retrieval, code editing, preview, version history, and runtime integration.
+
+PHASE 6 — DESIGN SYSTEM
+Perform the full UI/UX overhaul using the existing design references and project conventions.
+
+PHASE 7 — PERFORMANCE
+Measure and fix actual performance bottlenecks.
+
+PHASE 8 — TESTING
+Run regression tests, type checking, builds, and visual inspections.
+
+PHASE 9 — FINAL REVIEW
+Inspect the completed application again.
+
+Fix any regressions discovered during the final review.
+
+Do not declare completion while important identified work remains unfinished.
+
+==================================================
+16. AUTONOMOUS EXECUTION & RECOVERY
+==================================================
+
+You must continue working through the implementation.
+
+Do not stop at a small problem.
+
+Do not return a list of suggested changes instead of implementing them.
+
+Do not wait for the user to choose between obvious technical solutions.
+
+When a dependency is missing:
+- Check whether an existing dependency can solve the problem.
+- Inspect available packages.
+- Choose a compatible implementation.
+- Install dependencies only when necessary and permitted.
+
+When a provider is unavailable:
+- Check existing providers.
+- Implement a suitable fallback.
+- Keep the interface functional.
+- Document the limitation.
+
+When code changes create new errors:
+- Inspect the error.
+- Find its root cause.
+- Correct the implementation.
+- Rerun the relevant tests.
+
+When a feature is too large for one pass:
+- Break it into complete, independently verifiable stages.
+- Preserve working progress.
+- Continue with the next stage.
+- Do not mark unfinished work as completed.
+
+Do not unnecessarily rebuild the whole application.
+
+Prefer safe, incremental, architecture-aware improvements.
+
+Maintain a clear implementation checklist internally.
+
+==================================================
+17. FINAL DELIVERABLE
+==================================================
+
+Deliver the actual modified project.
+
+Include:
+
+1. Complete source-code changes.
+2. Updated components.
+3. Updated backend integrations.
+4. Updated response schemas.
+5. Required migrations, if any.
+6. Dependency changes.
+7. Environment configuration requirements.
+8. Testing results.
+9. Remaining external limitations.
+10. A concise change report.
+
+For every major feature, distinguish:
+
+- Implemented and tested.
+- Implemented but not fully tested.
+- Not implemented because of a documented blocker.
+
+Do not claim functionality that is only represented by a visual placeholder.
+
+Do not hide incomplete work.
+
+The project must remain runnable.
+
+Do not delete existing working features.
+
+==================================================
+FINAL PRODUCT STANDARD
+==================================================
+
+The finished LYNIX AI must deliver:
+
+A genuinely capable AI chat experience.
+
+A reliable Rich Response engine.
+
+Real internet research and media retrieval.
+
+Professional visual content rendering.
+
+Natural and responsive streaming.
+
+Accurate loading and activity states.
+
+A private internal reasoning process.
+
+A genuinely useful AI Workspace.
+
+Project-aware code generation and editing.
+
+Reliable previews and builds.
+
+A consistent, premium, original design system.
+
+Strong security and error recovery.
+
+The result must feel like a complete, carefully engineered AI product.
+
+Your responsibility is to complete the implementation, not merely explain how it could be done.
+
+START BY INSPECTING THE PROJECT, THEN PROCEED THROUGH IMPLEMENTATION AND TESTING UNTIL ALL ACHIEVABLE WORK IS COMPLETE.
+## ADDITIONAL QUALITY CONTROL — NO HALF-FINISHED IMPLEMENTATION
+
+These rules override any tendency to prioritize superficial completion.
+
+1. Never mark a task complete because a component was created.
+2. Never mark a feature complete because it appears in the interface.
+3. Never replace a real implementation with a mock.
+4. Never silently skip difficult requirements.
+5. Never leave TODO placeholders in critical functionality.
+6. Never remove an existing feature without documenting why and providing an appropriate replacement.
+7. Never hide errors to make the interface appear successful.
+8. Never use arbitrary delays to simulate AI intelligence.
+9. Never fabricate loading progress.
+10. Never invent search results, citations, media, or project functionality.
+11. Never modify unrelated project areas without understanding their dependencies.
+12. Never claim that a build passed without actually running it.
+13. Never claim that a feature was tested when it was only inspected.
+14. Never stop after the first successful build if important regression tests remain.
+15. Never sacrifice existing functionality for visual simplicity.
+
+### When you encounter a problem
+
+Use this process:
+
+UNDERSTAND → INVESTIGATE → IDENTIFY ROOT CAUSE → IMPLEMENT FIX → TEST → VERIFY → CONTINUE.
+
+If one approach fails, investigate an alternative.
+
+If a dependency is unavailable, check the existing environment and available alternatives.
+
+If an external service needs credentials, implement the integration correctly and report the exact configuration required.
+
+Do not repeatedly retry the same failed operation without changing the approach.
+
+### Work tracking
+
+Maintain an internal task ledger with:
+
+- Pending.
+- In progress.
+- Implemented.
+- Verified.
+- Blocked.
+
+Do not mark a task verified until its acceptance criteria pass.
+
+Do not abandon remaining tasks after completing one section.
+
+Continue through every achievable stage.
+
+The final response must accurately describe the actual state of the project, not the intended state.
+# ADDITIONAL MASTER DIRECTIVE — LYNIX AI THINKING, STATUS, STREAMING, ATTACHMENTS, SEARCH & MEDIA EXPERIENCE
+
+This section extends the previous LYNIX AI engineering specification.
+
+These requirements are mandatory and must be integrated into the existing architecture rather than implemented as disconnected UI experiments.
+
+==================================================
+01. FIX THE 60,000MS TIMEOUT PROBLEM
+==================================================
+
+CRITICAL BUG: AI requests currently encounter a 60,000ms timeout.
+
+This behavior must be investigated and corrected at the architectural level.
+
+A request must NOT be terminated simply because 60 seconds have passed while the AI is still actively working.
+
+Do not just change 60000 to 120000 or 300000.
+
+Find every timeout source in the complete request lifecycle.
+
+Search for:
+- 60000.
+- 60_000.
+- AbortSignal.timeout().
+- setTimeout().
+- Promise.race().
+- Axios timeout.
+- Fetch cancellation.
+- Provider-specific request timeout.
+- Serverless execution limits.
+- Reverse proxy timeout.
+- SSE timeout.
+- WebSocket timeout.
+- Database timeout.
+- Tool execution timeout.
+- Background task expiration.
+
+### A. Separate timeout categories
+
+Implement separate policies for:
+
+1. Connection timeout.
+2. First-token timeout.
+3. Inactivity timeout.
+4. Provider timeout.
+5. Individual tool timeout.
+6. Background job timeout.
+7. Infrastructure execution limits.
+
+Do not use one global timeout for everything.
+
+### B. Activity-aware request lifecycle
+
+Implement a real activity-aware lifecycle.
+
+Example:
+
+REQUEST_ACCEPTED
+→ CONNECTING
+→ MODEL_PROCESSING
+→ TOOL_EXECUTION
+→ MODEL_RESUMING
+→ STREAMING
+→ FINALIZING
+→ COMPLETED.
+
+Whenever the AI or an authorized tool is actively working, update the activity timestamp.
+
+Do not treat the total elapsed duration as proof that a request is inactive.
+
+### C. Heartbeat
+
+Implement heartbeat support for long-running operations.
+
+Use:
+- SSE heartbeat events.
+- WebSocket ping/pong where applicable.
+- Backend activity timestamps.
+- Frontend connection monitoring.
+- Background job status polling when streaming cannot remain connected.
+
+Heartbeats must keep the transport alive where the infrastructure supports it.
+
+Heartbeat events must not appear as fake AI messages.
+
+### D. Long-running operations
+
+If an AI task requires several minutes:
+
+- Keep the operation alive within infrastructure limits.
+- Preserve the job identifier.
+- Preserve conversation and task state.
+- Continue receiving results.
+- Reconnect when possible.
+- Resume from the last confirmed event.
+- Prevent duplicate execution.
+- Allow the user to cancel explicitly.
+
+If a provider does not support long-running streaming, use a background task architecture where possible.
+
+Do not keep an HTTP connection open indefinitely when the hosting platform does not support it.
+
+Instead, separate the task lifecycle from the connection lifecycle.
+
+### E. Recovery
+
+If the browser disconnects:
+
+- Do not automatically destroy the AI job.
+- Keep the task state on the server when supported.
+- Reconnect to the existing job.
+- Retrieve missed events.
+- Resume rendering.
+- Avoid submitting the same user request twice.
+
+If the provider genuinely fails, display an accurate error and offer retry or recovery.
+
+### F. Acceptance criteria
+
+- A request is not killed by a blanket 60-second timer.
+- Active work is not mistaken for inactivity.
+- Heartbeats do not create fake messages.
+- Long-running tasks preserve state.
+- Reconnection does not duplicate operations.
+- Provider failures remain detectable.
+- Actual infrastructure restrictions are respected.
+- No infinite loading after a real failure.
+
+==================================================
+02. ATTACHMENT-TO-TEXT HANDLING
+==================================================
+
+Investigate the current automatic TXT conversion system.
+
+Its behavior must follow these exact rules.
+
+### A. When the user sends an attachment without typing anything
+
+If the composer is completely empty and the user sends an attachment that requires a textual reference, automatically create the appropriate minimal text reference.
+
+The generated text must be exactly:
+
+lihat teks ini
+
+The text should appear as the attachment's associated prompt/reference.
+
+It must not create a long fabricated description.
+
+### B. When the user has already typed a message
+
+If the user has entered any actual text:
+
+- Preserve the original text.
+- Send the attachment with that text.
+- Do not create an additional TXT file.
+- Do not append "lihat teks ini".
+- Do not duplicate the prompt.
+- Do not overwrite the user's message.
+
+Example:
+
+User text:
+"Tolong analisis gambar ini."
+
+Attachment:
+image.png
+
+Expected:
+Send the original text and image together.
+
+Do not generate another TXT attachment.
+
+### C. When the user explicitly chooses ordinary text
+
+If the user chooses plain-text input:
+
+- Send ordinary text.
+- Do not automatically convert it into a TXT file.
+- Do not create an unnecessary file attachment.
+- Keep the message in the normal conversation pipeline.
+
+### D. Internal attachment representation
+
+Attachment metadata must be handled by the system.
+
+Use structured message data such as:
+
+- Attachment identifier.
+- File name.
+- MIME type.
+- File size.
+- Storage reference.
+- Associated prompt.
+- Upload status.
+
+Do not expose internal attachment metadata as raw text.
+
+Do not make the user see unnecessary technical content.
+
+### E. Attachment validation
+
+Support appropriate validation for:
+- Images.
+- PDFs.
+- Documents.
+- Text files.
+- Supported source-code files.
+- Other existing supported formats.
+
+Preserve the original file.
+
+Do not silently replace the original attachment with a generated TXT file.
+
+==================================================
+03. NEVER SHOW RAW CODE IN NORMAL AI CHAT
+==================================================
+
+This is a strict presentation and response-routing requirement.
+
+When the AI is performing code generation, editing files, creating applications, running commands, or modifying Workspace projects, raw implementation code must not spill into the normal conversation.
+
+Inspect the current response protocol and all code-output paths.
+
+### A. Separate output channels
+
+Implement distinct output categories:
+
+1. NORMAL_TEXT
+2. PRIVATE_REASONING
+3. PUBLIC_ACTIVITY
+4. CODE_ARTIFACT
+5. FILE_ARTIFACT
+6. TOOL_RESULT
+7. RICH_RESPONSE
+8. IMAGE_GENERATION
+9. WORKSPACE_OPERATION
+10. FINAL_SUMMARY
+
+Each category must have its own handling and renderer.
+
+### B. Code generation
+
+When the user asks for code or a project modification:
+
+- Route implementation into Workspace.
+- Save generated files in the project.
+- Display file names and change summaries.
+- Provide an appropriate preview.
+- Provide build and testing status.
+- Show a concise final explanation.
+
+Do not dump hundreds of lines into normal chat.
+
+Example public message:
+
+"I've updated the navigation and responsive layout. The changes are available in Workspace."
+
+Then show appropriate file references or an artifact preview.
+
+### C. Preserve intentional code answers
+
+Do not prohibit code in every situation.
+
+If the user explicitly asks for a short code example, snippet, explanation, or code block in an ordinary educational conversation, it may appear in the normal answer.
+
+The strict separation applies to project implementation, tool execution, and large code artifacts.
+
+### D. Never leak execution output
+
+Do not expose:
+- Raw internal tool payloads.
+- Internal JSON events.
+- Shell execution details unnecessarily.
+- Private prompts.
+- Environment secrets.
+- Internal orchestration metadata.
+
+Present useful, sanitized results instead.
+
+==================================================
+04. SEPARATE THINKING, ACTIVITY AND FINAL RESPONSE
+==================================================
+
+Redesign the AI thinking experience.
+
+The current thinking interface feels unnatural, opens too aggressively, and exposes confusing process information.
+
+Do not reproduce that behavior.
+
+### A. Three separate layers
+
+Create three independent layers:
+
+LAYER 1 — PRIVATE INTERNAL PROCESS
+
+Contains internal model operations and private reasoning.
+
+This must never be rendered as public chain-of-thought.
+
+LAYER 2 — PUBLIC ACTIVITY STATUS
+
+Displays concise, safe information about what the AI is actually doing.
+
+Examples:
+
+- Thinking
+- Searching the web
+- Reading sources
+- Analyzing an attachment
+- Finding images
+- Creating an image
+- Editing project files
+- Running build
+- Checking errors
+- Preparing response
+
+LAYER 3 — FINAL RESPONSE
+
+Contains the completed answer, rich components, references, and artifacts.
+
+Never mix these three layers.
+
+### B. Minimalist activity interface
+
+The thinking interface must be compact.
+
+Default behavior:
+- Closed or collapsed by default.
+- One small status indicator.
+- One short activity label.
+- Optional elapsed time.
+- Expand only when the user deliberately opens it.
+- No enormous thinking panels.
+- No automatic expansion whenever a new event arrives.
+- No endless animated paragraphs.
+- No fake reasoning transcript.
+
+When the operation completes, transition naturally to the final answer.
+
+### C. Activity transitions
+
+Example:
+
+Thinking
+→ Searching the web
+→ Reading sources
+→ Preparing response
+→ Completed.
+
+For coding:
+
+Thinking
+→ Reading project files
+→ Editing files
+→ Running build
+→ Checking errors
+→ Completed.
+
+For image generation:
+
+Preparing image
+→ Generating image
+→ Processing result
+→ Image ready.
+
+Only display transitions supported by real backend events.
+
+### D. Activity history
+
+If expanded, show a short activity timeline.
+
+It must contain operational events, not private model deliberations.
+
+Do not show hidden model thoughts under the label "Thinking".
+
+==================================================
+05. AI STATUS COMPONENT — RARE UI
+==================================================
+
+Integrate the requested component:
+
+npx shadcn@latest add swamimalode07/rare-ui/ai-status
+
+Official reference:
+https://www.rareui.com/components/aistatus
+
+Use it as the basis for the compact inline AI activity display.
+
+Required implementation:
+
+- Import AiStatus and AiStatusIcon where appropriate.
+- Connect state to the actual backend event protocol.
+- Use custom labels.
+- Support detail text.
+- Support completion and error states.
+- Preserve existing theme.
+- Keep it visually subtle.
+- Avoid unnecessary shimmer.
+- Avoid excessive animation.
+- Do not automatically expand it.
+
+Suggested states:
+
+thinking
+researching
+analyzing
+writing
+coding
+reading
+building
+generating
+done
+error
+
+Use custom states only when the actual operation warrants them.
+
+IMPORTANT:
+This component is a visual renderer, not an AI engine.
+
+It must not invent activity.
+
+Check its license and preserve the required visible Rare UI attribution if this component is shipped.
+
+Do not overwrite existing UI utilities without reviewing them first.
+
+==================================================
+06. THINKING ORB — AI THINKING VISUALIZATION
+==================================================
+
+Install the requested package:
+
+npm install thinking-orbs
+
+Documentation:
+https://www.npmjs.com/package/thinking-orbs
+
+Use:
+
+import { ThinkingOrb } from "thinking-orbs";
+
+This component must represent the current AI activity.
+
+Suggested mapping:
+
+- solving: actual analysis or problem-solving phase.
+- searching: active search and retrieval.
+- working: actual tool execution.
+- composing: writing the final response.
+- connecting: establishing a connection.
+- shaping: generating or structuring an artifact.
+- listening: voice input.
+
+Do not randomly change orb states for visual decoration.
+
+### Visual requirements
+
+- Small and refined.
+- Monochromatic.
+- Appropriate for the existing LYNIX design system.
+- No huge glowing sphere.
+- No unnecessary gradients.
+- No aggressive pulsing.
+- No excessive particle effects.
+- Respect reduced-motion preferences.
+
+Use one main orb for the current active operation.
+
+Do not create several competing orbs in one chat message.
+
+Do not represent an indeterminate orb as a percentage-based progress indicator.
+
+### Placement
+
+Place the orb beside the compact AI status label.
+
+It must not occupy a large section of the chat.
+
+The final response must remain visually dominant.
+
+==================================================
+07. BOT AVATAR SYSTEM
+==================================================
+
+Install:
+
+npm install bot-avatars
+
+Official npm package:
+https://www.npmjs.com/package/bot-avatars
+
+Inspect the actual package API and available avatar states before integration.
+
+Use bot avatars as an identity and activity visualization system.
+
+Required behavior:
+
+- Stable bot identity.
+- Consistent avatar appearance.
+- Idle state.
+- Working state.
+- Sleeping or inactive state where appropriate.
+- Appropriate motion.
+- Accessible fallback.
+- Reduced-motion support.
+
+Use a single consistent assistant avatar.
+
+Do not randomly change its appearance between messages.
+
+The avatar must complement the existing LYNIX brand.
+
+Do not turn the entire application into a cartoon interface.
+
+The avatar should be a small visual identity element.
+
+Use animation only when it communicates actual activity.
+
+==================================================
+08. IMAGE GENERATION LOADING — IMG-FX
+==================================================
+
+Install:
+
+npm install img-fx three
+
+Official package:
+https://github.com/Jakubantalik/img-fx
+
+Inspect package documentation and peer dependencies.
+
+Use the image generation loading effect for actual image generation operations.
+
+Do not use it as a generic chat loading animation.
+
+### Required lifecycle
+
+IMAGE_REQUESTED
+→ GENERATION_STARTED
+→ GENERATION_PROCESSING
+→ IMAGE_AVAILABLE
+→ IMAGE_REVEAL
+→ COMPLETED.
+
+### Behavior
+
+- Display the correct image container.
+- Preserve the requested aspect ratio.
+- Show a suitable loading visualization.
+- Use actual generation state.
+- Reveal the real generated image.
+- Handle failed generation.
+- Allow retry.
+- Avoid flashing unrelated sample images.
+- Avoid false completion.
+- Avoid infinite loading.
+
+The effect must not pretend that the image is generated while the backend is still processing.
+
+When a real image becomes available, reveal that image.
+
+If the effect fails or WebGL is unavailable, fall back to a clean static skeleton or standard image transition.
+
+Respect reduced-motion settings.
+
+### Performance
+
+- Lazy-load the effect.
+- Avoid initializing unnecessary Three.js contexts.
+- Dispose GPU resources.
+- Avoid memory leaks.
+- Do not create a WebGL context for every message.
+- Keep mobile performance acceptable.
+
+==================================================
+09. SEARCH ENGINE — NO WIKIPEDIA-ONLY BEHAVIOR
+==================================================
+
+The current research behavior must be improved.
+
+The AI must not rely exclusively on Wikipedia.
+
+It must not default to Wikipedia for unrelated topics.
+
+Implement topic-aware search orchestration.
+
+### A. Search only when requested
+
+Follow this exact policy:
+
+- If the user explicitly asks to search, research, browse, find sources, look up current information, or retrieve internet content, perform web research.
+- If the user explicitly asks not to search, do not search.
+- If the user asks a normal question without requesting internet research, answer using available model knowledge.
+- Do not automatically invoke search tools for every ordinary conversation.
+- Do not perform hidden unnecessary searches simply to create the impression of intelligence.
+
+If information may be outdated, make the limitation clear rather than pretending to have verified it online.
+
+### B. Topic-aware search
+
+Understand the topic before selecting sources.
+
+Examples:
+
+PROGRAMMING:
+- Official documentation.
+- GitHub repositories.
+- Package registries.
+- Developer blogs.
+- Technical discussions.
+- Stack Overflow where relevant.
+
+AI AND MACHINE LEARNING:
+- Official research papers.
+- Technical documentation.
+- Research organizations.
+- Model documentation.
+- Relevant benchmark publications.
+
+GAMING:
+- Official game websites.
+- Developer documentation.
+- Community sources.
+- Game databases.
+- Relevant gameplay references.
+
+EDUCATION:
+- Educational institutions.
+- Academic publications.
+- Textbooks and trusted educational resources.
+- Official educational references.
+
+NEWS:
+- Reputable news publishers.
+- Original announcements.
+- Official statements.
+- Recent reports.
+
+PRODUCTS:
+- Official manufacturer websites.
+- Product documentation.
+- Independent reviews.
+- Relevant community experiences.
+
+GENERAL TOPICS:
+- Sources that actually specialize in the topic.
+
+### C. Search provider diversity
+
+Build a provider abstraction layer.
+
+Use available search providers and retrieval systems.
+
+Do not hardcode a single website.
+
+Do not make Wikipedia the default source for every query.
+
+Wikipedia may be used when it is relevant, but it must not dominate unrelated searches.
+
+### D. Search planning
+
+For every requested research operation:
+
+1. Identify the subject.
+2. Identify the specific information requested.
+3. Generate relevant queries.
+4. Select suitable source categories.
+5. Retrieve results.
+6. Filter irrelevant pages.
+7. Deduplicate sources.
+8. Read relevant pages.
+9. Verify important claims.
+10. Generate citations.
+11. Present findings.
+
+### E. Search quality
+
+Avoid:
+- Searching unrelated terms.
+- Repeating identical queries.
+- Using only one weak source.
+- Treating snippets as fully read articles.
+- Citing irrelevant sources.
+- Using outdated sources for current information.
+- Fabricating search results.
+
+Use multiple sources when the topic requires corroboration.
+
+Do not search the entire internet indiscriminately.
+
+Search broadly enough to discover relevant sources, then narrow intelligently.
+
+### F. Search status
+
+The UI should display:
+
+Searching the web
+Reading relevant sources
+Comparing information
+Preparing response
+
+Use accurate counts when available.
+
+Never say "Reading 10 sources" when only two pages were actually retrieved.
+
+==================================================
+10. SEARCH VISUAL EXPERIENCE
+==================================================
+
+Search UI must be minimalist.
+
+Do not make a huge search dashboard appear inside every answer.
+
+Use:
+- Small orb.
+- Short status label.
+- Optional source count.
+- Compact source references.
+- Expandable details when useful.
+
+When the AI finds images, show them contextually inside the final response.
+
+Do not show every raw search result to the user.
+
+The final answer should contain selected, relevant findings.
+
+### Search result presentation
+
+Use appropriate layouts:
+
+- Short answer: citations inline.
+- Research answer: compact source list.
+- Comparison: comparison table.
+- Image search: relevant image gallery.
+- Tutorial: contextual references and steps.
+- Documentation: direct documentation links.
+
+Never force all results into cards.
+
+==================================================
+11. PROCESS ROUTING — TEXT, CODE, IMAGE, RESEARCH AND WORKSPACE
+==================================================
+
+Implement a centralized task classification and response-routing system.
+
+Before execution, identify the operation type.
+
+Supported operation categories:
+
+NORMAL_CONVERSATION
+QUESTION_ANSWERING
+WEB_RESEARCH
+IMAGE_RETRIEVAL
+IMAGE_GENERATION
+VIDEO_RETRIEVAL
+CODE_EXAMPLE
+CODE_GENERATION
+WORKSPACE_EDIT
+WORKSPACE_BUILD
+FILE_ANALYSIS
+DOCUMENT_GENERATION
+DATA_ANALYSIS
+DIAGRAM_GENERATION
+OTHER_TOOL_EXECUTION.
+
+Each operation must use its appropriate pipeline.
+
+### Examples
+
+User: "Apa itu React?"
+
+Expected:
+Normal text answer.
+
+No unnecessary search.
+No thinking transcript.
+No code artifact unless useful.
+
+User: "Cari dokumentasi React terbaru."
+
+Expected:
+Research pipeline.
+Topic-aware search.
+Actual sources.
+Compact search status.
+Cited final answer.
+
+User: "Buatkan website portfolio."
+
+Expected:
+Workspace pipeline.
+Project planning.
+File generation.
+Code artifacts.
+Build and preview.
+Concise final response.
+
+No raw project code dumped into chat.
+
+User: "Buat gambar sebuah kota futuristik."
+
+Expected:
+Image generation pipeline.
+Image-generation loading effect.
+Actual generated image.
+No unrelated search process.
+
+User: "Tolong analisis gambar ini."
+
+Expected:
+Attachment analysis.
+Relevant activity status.
+Image-aware response.
+No unnecessary TXT conversion if text was already provided.
+
+==================================================
+12. REFERENCE VISUALS — PREVIOUSLY PROVIDED PHOTOS AND VIDEOS
+==================================================
+
+The previous screenshots, images, and video references supplied by the user are part of the design requirements.
+
+Do not ignore them.
+
+Before implementing the visual system:
+
+1. Locate and inspect the available reference images.
+2. Inspect the supplied video references.
+3. Review their actual visual composition.
+4. Identify animation timing and movement.
+5. Identify component placement.
+6. Identify typography and spacing.
+7. Identify visual hierarchy.
+8. Identify the desired loading behavior.
+9. Compare the current LYNIX implementation with those references.
+10. Build a practical implementation specification from the observations.
+
+Do not blindly copy the references.
+
+Use them to understand the intended interaction and visual direction.
+
+If an earlier reference is not accessible in the current project environment, do not pretend to have inspected it.
+
+Identify the missing reference explicitly and continue using all references that are available.
+
+### Specific reference goals
+
+- AI status should feel integrated into the chat.
+- Thinking should not suddenly open a large panel.
+- The thinking indicator should feel alive but restrained.
+- Search should remain compact.
+- Media generation should have a dedicated visual loading treatment.
+- The bot avatar should feel consistent.
+- The final answer should receive the most visual attention.
+- Process information must remain separate from final content.
+
+==================================================
+13. FINAL ACCEPTANCE TESTS
+==================================================
+
+Test every requirement.
+
+TIMEOUT:
+- Active work lasting more than 60 seconds.
+- Delayed first token.
+- Long tool operation.
+- Multiple sequential tool calls.
+- Browser disconnect.
+- Reconnection.
+- Provider failure.
+- Explicit cancellation.
+
+ATTACHMENTS:
+- Attachment with empty composer.
+- Attachment with text.
+- Plain text without attachment.
+- Multiple attachments.
+- Failed upload.
+- Unsupported file.
+
+CODE:
+- Short educational snippet.
+- Large project generation.
+- Multi-file Workspace modification.
+- Build logs.
+- Code artifact rendering.
+- Final summary.
+
+THINKING:
+- Initial thinking.
+- Searching.
+- Tool execution.
+- Code generation.
+- Image generation.
+- Completion.
+- Error.
+- Cancellation.
+
+SEARCH:
+- Explicit web research.
+- Documentation search.
+- News search.
+- Educational search.
+- Gaming research.
+- Image search.
+- Search provider failure.
+- No-results behavior.
+- No-search ordinary conversation.
+
+IMAGE:
+- Image generation starts.
+- Image generation takes a long time.
+- Image generation succeeds.
+- Image generation fails.
+- WebGL unavailable.
+- Reduced-motion enabled.
+
+Verify actual results.
+
+Do not claim success merely because the component renders.
+
+==================================================
+FINAL REQUIREMENT
+==================================================
+
+Integrate these improvements into the previous complete LYNIX AI overhaul.
+
+Do not create a separate experimental page that is disconnected from the real chat.
+
+The new behavior must work in the actual conversation interface and Workspace.
+
+Preserve existing features.
+
+Implement the backend event protocol, response routing, frontend rendering, and persistence consistently.
+
+The final experience must be minimal, intelligent, responsive, accurate, and professionally engineered.
+
+Do not expose private reasoning.
+
+Do not dump implementation code into ordinary chat.
+
+Do not terminate active requests because of an arbitrary 60-second timer.
+
+Do not search without user intent.
+
+Do not make search Wikipedia-only.
+
+Do not fake activity.
+
+Inspect, implement, test, and verify every achievable requirement.
